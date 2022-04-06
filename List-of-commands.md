@@ -63,7 +63,7 @@ Module for sending images, music, videos.
 - `/stupid`: When someone is stupid on the Internet.
 - `/heretic`: WHAT A GREAT DAY.
 - `/bricole`: BRICOLE.
-- `/trolled`: We do a little bit of trolling.
+- `/trolled` (aliases: `/cliquesurmoi`, `/playsound`): We do a little bit of trolling.
 - `/nft` (aliases: `/scam`): Get your exclusive NFT.
 - `/pointeur` (aliases: `/baisepointeur`): On baise tous les pointeurs.
 - `/dum` (aliases: `/dumb`): When someone is dumb.
