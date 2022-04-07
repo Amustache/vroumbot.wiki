@@ -71,6 +71,7 @@ Module for sending images, music, videos.
 - `/dog` (aliases: `/woof`, `/dogo`, `/doggo`): Get a dog!
 - `/misty`: Get a special dog!
 - `/xkcd` (aliases: `/insertRelevantXKCDComicHere`): Random or specific XKCD.
+- `/funny`: When this is funny and you want to acknowledge it.
 
 ### Private jokes
 Module with context-specific jokes.
