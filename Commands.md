@@ -1,4 +1,3 @@
-# List of commands
 The different commands are grouped into modules, which in turn are grouped into categories. This makes it easier to find your way around.
 
 > Legend:
