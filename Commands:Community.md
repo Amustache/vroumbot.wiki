@@ -12,7 +12,7 @@ Level up, baby!
 | `/levelup` | `/levelupdate` | Placeholder function to send a level update (basically used to disable firing the levelup pic). | ✔️ | ❌ |
 | `/level` | `/mylevel` | Get users levels. | ✔️ | ❌ |
 | `/levels` | `/leaderboard` | Get users leaderboard. | ✔️ | ❌ |
-| `/reset_levels` |  | Reset based on a groupchat export. | ✔️ | ❌ |
+| `/reset_levels` |  | Reset based on a groupchat export. | 🚫 | ✔️ |
 
 ## Karma
 Karma module is used to handle karma in groupchats.
