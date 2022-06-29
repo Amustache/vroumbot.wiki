@@ -9,6 +9,7 @@ Level up, baby!
 
 | Command | Aliases | Description | Enabled by default? | Admin only? |
 |---|---|---|---|---|
+| `/levelup` | `/levelupdate` | Placeholder function to send a level update (basically used to disable firing the levelup pic). | ✔️ | ❌ |
 | `/level` | `/mylevel` | Get users levels. | ✔️ | ❌ |
 | `/levels` | `/leaderboard` | Get users leaderboard. | ✔️ | ❌ |
 | `/reset_levels` |  | Reset based on a groupchat export. | ✔️ | ❌ |
