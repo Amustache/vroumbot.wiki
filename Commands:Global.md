@@ -1,4 +1,3 @@
-# Global
 These commands are considered global and directly available within the bot.
 > - ✔️: Yes.
 > - ❌: No.
