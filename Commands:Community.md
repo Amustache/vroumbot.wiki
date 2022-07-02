@@ -19,10 +19,7 @@ Karma module is used to handle karma in groupchats.
 
 | Command | Aliases | Description | Enabled by default? | Admin only? |
 |---|---|---|---|---|
-| `/angryplus` | `/angrypos`<br/>`/angrybravo`<br/>`/angry` | Add karma to user by replying to a message, with a twist. | ✔️ | ❌ |
-| `/plus` | `/pos`<br/>`/bravo` | Add karma to user by replying to a message. | ✔️ | ❌ |
-| `/moins` | `/minus`<br/>`/min`<br/>`/neg`<br/>`/non` | Remove karma to user by replying to a message. | ✔️ | ❌ |
-| `/meh` |  | Do absolutely nothing to the karma. | ✔️ | ❌ |
+| `/angryplus`<br/>`/plus`<br/>`/moins`<br/>`/meh` | `/angryplus`:<br/>- `/angrypos`<br/>- `/angrybravo`<br/>- `/angry`<br/>`/plus`:<br/>- `/pos`<br/>- `/bravo`<br/>`/moins`:<br/>- `/minus`<br/>- `/min`<br/>- `/neg`<br/>- `/non` | Add karma to user by replying to a message.<br/>Depending on the keyword, it can add or remove karma - or don't do anything at all.<br/>Sometimes, a react is send along the modification. | ✔️ | ❌ |
 | `/karma` | `/getkarma` | Give the karma score for a user by replying, or karma scores from a chat. | ✔️ | ❌ |
 | `/setkarma` |  | Set karma of someone. | ✔️ | ✔️ |
 
