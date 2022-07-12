@@ -62,8 +62,8 @@ Per data table
 
 ### ChatCommand
 
-*   `chatid`: `id` of the Telegram chat(https://core.telegram.org/constructor/chat) linked to that command.
-*   `commandname`: Which command
+*   `chatid`: `id` of the [Telegram chat](https://core.telegram.org/constructor/chat) linked to that command.
+*   `commandname`: Which command is to be enabled or disabled.
 *   `enabled`: Status of the command (enabled or not).
 *   `lastusage`: The last time the command was used.
 
