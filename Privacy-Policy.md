@@ -75,5 +75,5 @@ Reminders and alarms within a groupchat.
 [^karma]: https://github.com/Amustache/vroumbot/wiki/Commands:Community#karma
 [^remindme]: https://github.com/Amustache/vroumbot/wiki/Commands:Community#remindme
 [^tlguser]: https://core.telegram.org/constructor/user
-[^tlgchat]: 
+[^tlgchat]: https://core.telegram.org/constructor/chat
 [^tlgmessage]: https://core.telegram.org/constructor/message
