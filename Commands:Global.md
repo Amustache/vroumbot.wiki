@@ -12,6 +12,7 @@ Module that contains admin commands.
 | `/enablecommand` | `/disablecommand`<br/>`/enable`<br/>`/disable` | Enable or disable a command. | 🚫 | ✔️ |
 | `/enablemodule` |  | Enable or disable a module. | 🚫 | ✔️ |
 | `/amiadmin` |  | Check if one is admin. This is mainly for testing purposes. | 🚫 | ✔️ |
+| `/listenabled` | `/listenabled`<br/>`/listdisabled` | Show explicitly enabled/disabled commands. | 🚫 | ❌ |
 
 ## Bot
 Functionalities directly related to the bot.
