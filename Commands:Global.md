@@ -23,6 +23,8 @@ Functionalities directly related to the bot.
 | `/contribute` | `/github`<br/>`/source`<br/>`/git`<br/>`/contrib` | How to contribute. To get the Git repo, basically. | 🚫 | ❌ |
 | `/feedback` | `/suggestion`<br/>`/suggest` | Get a written feedback, forward it to the admins groupchat or chat, and add it to Trello. | 🚫 | ❌ |
 | `/feedbacks` | `/listfeedbacks` | Send the first `MAX_FEEDBACKS` as a list to the user. | 🚫 | ❌ |
+| `/optout` |  | If you do /optout in a random chat, it "locks" you out of the chat community stuff, and wipes your data related to that chat.<br/>If you do /optout in @vroumbot, it "locks" you from everywhere, and wipes all your data.<br/>In both cases, the bot doesn't collect anything anymore. | 🚫 | ❌ |
+| `/gdpr` |  | Send the link to Vroumbot's [Privacy Policy](https://github.com/Amustache/vroumbot/wiki/Privacy-Policy). | 🚫 | ❌ |
 
 ## Special
 Basic Telegram information and administration.
