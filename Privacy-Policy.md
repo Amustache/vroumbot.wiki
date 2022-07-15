@@ -1,5 +1,5 @@
 
-_Updated on July 12nd 2022._
+_Updated on July 12th 2022._
 
 * This privacy policy is a work in progress and is subject to change. Be sure to check it occasionnaly to be sure you still agree with the terms.
 * This privacy policy only applies to the instance of Vroumbot associated with the username [@vroumbot on Telegram](https://t.me/vroumbot). Any other instance of this bot needs its own privacy policy.
