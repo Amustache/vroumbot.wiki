@@ -9,7 +9,7 @@ Module that contains admin commands.
 
 | Command | Aliases | Description | Enabled by default? | Admin only? |
 |---|---|---|---|---|
-| `/enablecommand` | `/disablecommand`<br/>`/enable`<br/>`/disable` | Enable or disable a command. | 🚫 | ✔️ |
+| `/enablecommand` | `/disablecommand`<br/>`/enable`<br/>`/disable`<br/>`/activate`<br/>`/deactivate` | Enable or disable a command. | 🚫 | ✔️ |
 | `/enablemodule` |  | Enable or disable a module. | 🚫 | ✔️ |
 | `/amiadmin` |  | Check if one is admin. This is mainly for testing purposes. | 🚫 | ✔️ |
 | `/listenabled` | `/listenabled`<br/>`/listdisabled` | Show explicitly enabled/disabled commands. | 🚫 | ❌ |
