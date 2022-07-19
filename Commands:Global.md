@@ -13,6 +13,7 @@ Module that contains admin commands.
 | `/enablemodule` |  | Enable or disable a module. | 🚫 | ✔️ |
 | `/amiadmin` |  | Check if one is admin. This is mainly for testing purposes. | 🚫 | ✔️ |
 | `/listenabled` | `/listenabled`<br/>`/listdisabled` | Show explicitly enabled/disabled commands. | 🚫 | ❌ |
+| `/reboot` |  | Trigger a bot reboot on the server. | 🚫 | ✔️ |
 
 ## Bot
 Functionalities directly related to the bot.
