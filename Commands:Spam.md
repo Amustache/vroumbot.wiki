@@ -45,6 +45,7 @@ Private jokes! Yay!
 | `/crypto` | `/bully` | bullying cryptobros is never unethical. | ❌ | ❌ |
 | `/stopdoing` | `/stopdoingstopdoing``/stopdoingstopdoings` | This meme template was supposed to be satire. | ❌ | ❌ |
 | `/motiondordre` |  | Motion d'ordre! | ❌ | ❌ |
+| `/enretard` | `/retard` | When someone is late for a meeting. | ❌ | ❌ |
 
 ## Text
 Text spam! Yay!
