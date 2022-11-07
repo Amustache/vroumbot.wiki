@@ -29,6 +29,7 @@ Media spam! Yay!
 | `/funny` |  | That's funny | ❌ | ❌ |
 | `/gm` | `/goodmorning` | Good morning y'all! | ❌ | ❌ |
 | `/spam` |  | Because, y'know. Guns kill people. | ✔️ | ❌ |
+| `/repo` |  | GIB REPO | ❌ | ❌ |
 
 ## Private jokes
 Private jokes! Yay!
