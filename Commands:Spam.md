@@ -30,6 +30,7 @@ Media spam! Yay!
 | `/gm` | `/goodmorning` | Good morning y'all! | ❌ | ❌ |
 | `/spam` |  | Because, y'know. Guns kill people. | ✔️ | ❌ |
 | `/repo` |  | GIB REPO | ❌ | ❌ |
+| `/speedrun` | `/summoningsalt` | Speedrun time. | ❌ | ❌ |
 
 ## Private jokes
 Private jokes! Yay!
